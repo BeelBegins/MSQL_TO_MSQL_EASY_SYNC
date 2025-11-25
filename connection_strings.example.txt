@@ -1,0 +1,16 @@
+# Example connection strings (DO NOT PUT REAL CREDENTIALS HERE)
+# Format:
+# 5-value: Server,Database,Username,Password,Target
+# 6-value: Server,Port,Database,Username,Password,Target
+# Use Target column value 'Yes' (case-insensitive) to mark the target database/connection.
+
+# Example target (replace fields with real values when deploying, but keep out of git!)
+# my-target-server,1433,master,sa,YourStrongPassword,Yes
+
+# Example source
+# branch-server,1433,Inventory,sa,YourStrongPassword,No
+
+# NOTES:
+# - This project intentionally does not track a real `connection_strings.txt` in source control
+#   to avoid leaking credentials. Copy this file to `connection_strings.txt` and fill values
+#   on the deployment machine or store credentials using a secret manager.

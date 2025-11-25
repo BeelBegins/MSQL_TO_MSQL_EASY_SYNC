@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+env/
+venv/
+.venv/
+ENV/
+
+# Logs and runtime files
+log/
+*.log
+
+# Database files
+*.sqlite3
+
+# Editor directories
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+
+# Connection strings (may contain credentials) - keep them out of the repo
+connection_strings.txt
