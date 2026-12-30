@@ -52,8 +52,8 @@ Note: On Windows you may need to install the Microsoft ODBC Driver for SQL Serve
 
 - Example lines (see `connection_strings.txt`):
 
-  - `sto,8070,,sa,Ipos9898,Yes`  (target marked with `Yes` in last column)
-  - `askari-14,Inventory,sa,Ipos9898,No`  (source marked `No`)
+  - `sto,8070,,sa,YourPassword,Yes`  (target marked with `Yes` in last column)
+  - `askari-14,Inventory,sa,YourPassword,No`  (source marked `No`)
 
 - Lines beginning with `#` are ignored.
 
